@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<!--
+  ============================================================
+  PORTFOLIO PERSONAL · Ailen Jazmin Paz
+  ============================================================
+  Estructura HTML5 semántica.
+  - <html> engloba todo el documento
+  - <head> contiene metadatos, título y enlaces a CSS/fuentes
+  - <body> contiene el contenido visible
+  CSS aplicado mediante hoja externa (.css) — "tercera forma"
+  de insertar CSS, recomendada para reutilizar estilos en
+  múltiples archivos HTML (UADE, Exposición de Experto).
+  ============================================================
+-->
+<html lang="es">
+<head>
+  <!-- Metadatos básicos -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio personal de Ailen Jazmin Paz — Estudiante de Administración de Empresas, interesada en marketing y diseño UX/UI.">
+  <meta name="author" content="Ailen Jazmin Paz">
+
+  <!-- Título de la pestaña del navegador -->
+  <title>Ailen Jazmin Paz · Portfolio</title>
+
+  <!-- Tipografías de Google Fonts: Fraunces (display) + Inter Tight (cuerpo) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,700;1,9..144,300&family=Inter+Tight:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Hoja de estilos externa (rel="stylesheet" es obligatorio) -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+  <!-- ===========================================================
+       BARRA DE NAVEGACIÓN
+       Navegación interna mediante anclas (#sobre-mi, #proyectos…)
+       =========================================================== -->
+  <header class="nav" role="banner">
+    <a href="#inicio" class="nav__logo" aria-label="Inicio">
+      <span class="nav__logo-mark">A</span>
+      <span class="nav__logo-text">Ailen Paz</span>
+    </a>
+
+    <nav class="nav__links" aria-label="Navegación principal">
+      <a href="#sobre-mi">Sobre mí</a>
+      <a href="#habilidades">Habilidades</a>
+      <a href="#proyectos">Proyectos</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <!-- ===========================================================
+       SECCIÓN HERO · Inicio
+       =========================================================== -->
+  <main id="inicio">
+
+    <section class="hero" aria-labelledby="hero-title">
+      <!-- Etiqueta superior -->
+      <p class="hero__eyebrow">Portfolio · 2026</p>
+
+      <!-- Título principal: <h1> es el más importante de la página -->
+      <h1 id="hero-title" class="hero__title">
+        Hola, soy <em>Ailen</em>.<br>
+        Diseño <span class="accent">experiencias</span><br>
+        digitales con propósito.
+      </h1>
+
+      <p class="hero__lead">
+        Estudiante de Administración de Empresas con foco en <strong>marketing</strong>
+        y <strong>diseño web</strong>. Aprendiendo a construir interfaces claras,
+        funcionales y centradas en el usuario.
+      </p>
+
+      <div class="hero__actions">
+        <a href="#proyectos" class="btn btn--primary">Ver proyectos</a>
+        <a href="#contacto" class="btn btn--ghost">Contactarme</a>
+      </div>
+
+      <!-- Detalle decorativo: índice visual al estilo editorial -->
+      <aside class="hero__index" aria-hidden="true">
+        <span>01 — Sobre mí</span>
+        <span>02 — Habilidades</span>
+        <span>03 — Proyectos</span>
+        <span>04 — Contacto</span>
+      </aside>
+    </section>
+
+    <!-- ===========================================================
+         SECCIÓN SOBRE MÍ
+         id="sobre-mi" → permite enlace tipo /#sobre-mi
+         =========================================================== -->
+    <section id="sobre-mi" class="section">
+      <header class="section__header">
+        <span class="section__num">01</span>
+        <h2 class="section__title">Sobre mí</h2>
+      </header>
+
+      <div class="about">
+        <p class="about__text">
+          Tengo <strong>24 años</strong> y soy estudiante de
+          <strong>Administración de Empresas</strong>. Me apasiona el cruce
+          entre el negocio y la tecnología: cómo una buena estrategia, sumada
+          a una experiencia digital cuidada, puede transformar la relación
+          entre una marca y sus usuarios.
+        </p>
+        <p class="about__text">
+          Actualmente curso <em>Diseño y Desarrollo Web</em> en la UADE,
+          donde aprendí los fundamentos de <strong>HTML semántico</strong>,
+          <strong>CSS en cascada</strong> y arquitectura cliente–servidor.
+          Busco desarrollarme en <strong>marketing digital</strong> y
+          <strong>diseño UX/UI</strong>.
+        </p>
+
+        <!-- Lista de datos rápidos -->
+        <ul class="about__facts">
+          <li><span>Edad</span><strong>24</strong></li>
+          <li><span>Ubicación</span><strong>Buenos Aires, AR</strong></li>
+          <li><span>Estudia en</span><strong>UADE</strong></li>
+          <li><span>Idioma</span><strong>Español · Inglés</strong></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===========================================================
+         SECCIÓN HABILIDADES
+         =========================================================== -->
+    <section id="habilidades" class="section">
+      <header class="section__header">
+        <span class="section__num">02</span>
+        <h2 class="section__title">Habilidades</h2>
+      </header>
+
+      <!-- Grilla de tarjetas -->
+      <div class="skills">
+        <article class="skill-card">
+          <h3 class="skill-card__title">HTML semántico</h3>
+          <p class="skill-card__text">
+            Uso correcto de etiquetas como <code>&lt;header&gt;</code>,
+            <code>&lt;section&gt;</code>, <code>&lt;article&gt;</code>,
+            <code>&lt;strong&gt;</code> y <code>&lt;em&gt;</code> para dar
+            estructura y significado al contenido.
+          </p>
+        </article>
+
+        <article class="skill-card">
+          <h3 class="skill-card__title">CSS en cascada</h3>
+          <p class="skill-card__text">
+            Aplicación de estilos mediante hojas externas, selectores de
+            etiqueta, clase, ID y compuestos. Resolución de conflictos por
+            especificidad y orden.
+          </p>
+        </article>
+
+        <article class="skill-card">
+          <h3 class="skill-card__title">Diseño responsive</h3>
+          <p class="skill-card__text">
+            Layouts adaptables a cualquier dispositivo usando Flexbox, Grid
+            y <em>media queries</em>. Mobile-first como punto de partida.
+          </p>
+        </article>
+
+        <article class="skill-card">
+          <h3 class="skill-card__title">Accesibilidad</h3>
+          <p class="skill-card__text">
+            Contraste de color, atributos <code>alt</code>, navegación por
+            teclado y jerarquía clara de encabezados <code>h1</code>–<code>h6</code>.
+          </p>
+        </article>
+
+        <article class="skill-card">
+          <h3 class="skill-card__title">UX / UI básico</h3>
+          <p class="skill-card__text">
+            Principios de jerarquía visual, ritmo tipográfico y composición
+            espacial aplicados a interfaces digitales.
+          </p>
+        </article>
+
+        <article class="skill-card">
+          <h3 class="skill-card__title">Git &amp; GitHub</h3>
+          <p class="skill-card__text">
+            Control de versiones, repositorios públicos y publicación de
+            sitios estáticos con <strong>GitHub Pages</strong>.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===========================================================
+         SECCIÓN PROYECTOS / META
+         =========================================================== -->
+    <section id="proyectos" class="section">
+      <header class="section__header">
+        <span class="section__num">03</span>
+        <h2 class="section__title">Proyectos &amp; meta</h2>
+      </header>
+
+      <!-- Tarjeta principal con la meta profesional -->
+      <article class="project project--featured">
+        <div class="project__tag">Objetivo profesional</div>
+        <h3 class="project__title">
+          Formar parte de un equipo y diseñar
+          <em>experiencias digitales</em> claras y centradas en el usuario.
+        </h3>
+        <p class="project__text">
+          Mi meta es desarrollarme en <strong>UX/UI</strong> dentro de una
+          empresa que valore el diseño como herramienta estratégica.
+          Hoy estoy en pleno aprendizaje: combino la mirada de Administración
+          con la práctica de Diseño Web para construir un perfil híbrido.
+        </p>
+        <ul class="project__list">
+          <li>Aprendizaje continuo en HTML, CSS y fundamentos de UX</li>
+          <li>Construcción de portfolio público en GitHub</li>
+          <li>Lectura constante de casos de diseño y marketing</li>
+        </ul>
+      </article>
+
+      <!-- Tarjeta secundaria: este mismo portfolio como proyecto -->
+      <article class="project">
+        <div class="project__tag">Proyecto actual</div>
+        <h3 class="project__title">Este portfolio</h3>
+        <p class="project__text">
+          Sitio personal hecho desde cero con <strong>HTML5</strong> y
+          <strong>CSS3</strong>, sin frameworks. Aplica los conceptos de
+          la materia: estructura semántica, hoja de estilos externa, uso
+          de selectores y diseño responsive.
+        </p>
+      </article>
+    </section>
+
+    <!-- ===========================================================
+         SECCIÓN CONTACTO
+         =========================================================== -->
+    <section id="contacto" class="section section--contact">
+      <header class="section__header">
+        <span class="section__num">04</span>
+        <h2 class="section__title">Contacto</h2>
+      </header>
+
+      <p class="contact__lead">
+        ¿Querés escribirme? Estoy abierta a propuestas, prácticas
+        profesionales y oportunidades para crecer en diseño y marketing.
+      </p>
+
+      <!-- Enlaces directos: la etiqueta <a> con href crea hipervínculos -->
+      <div class="contact__links">
+        <a class="contact__link" href="mailto:ailpaz@uade.edu.ar">
+          <span class="contact__label">Email</span>
+          <span class="contact__value">ailpaz@uade.edu.ar</span>
+        </a>
+
+        <a class="contact__link" href="https://github.com/" target="_blank" rel="noopener">
+          <span class="contact__label">GitHub</span>
+          <span class="contact__value">github.com/tu-usuario</span>
+        </a>
+
+        <a class="contact__link" href="#inicio">
+          <span class="contact__label">Volver</span>
+          <span class="contact__value">↑ al inicio</span>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===========================================================
+       PIE DE PÁGINA
+       =========================================================== -->
+  <footer class="footer">
+    <p>© 2026 Ailen Jazmin Paz · Hecho con HTML &amp; CSS</p>
+    <p class="footer__small">UADE · Diseño y Desarrollo Web</p>
+  </footer>
+
+</body>
+</html>
